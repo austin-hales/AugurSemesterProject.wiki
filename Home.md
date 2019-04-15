@@ -27,7 +27,8 @@
 ***
 ### ERD
 ### DDL
-`ALTER TABLE `projects` DROP FOREIGN KEY `fk_projects`;
+`
+ALTER TABLE `projects` DROP FOREIGN KEY `fk_projects`;
 ALTER TABLE `projects` DROP FOREIGN KEY `fk_projects_1`;
 ALTER TABLE `projects` DROP FOREIGN KEY `fk_projects_2`;
 
