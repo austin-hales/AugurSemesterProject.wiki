@@ -78,8 +78,8 @@ ALTER TABLE projects ADD CONSTRAINT fk_projects_2 FOREIGN KEY (id) REFERENCES pr
 ***
 
 ### User Interface Files
-1. First one
-2. Second
+1. NewForm.vue
+2. AugurTabs.vue
 3. Third
 
 ### Model Files (Database Access)
@@ -88,7 +88,7 @@ ALTER TABLE projects ADD CONSTRAINT fk_projects_2 FOREIGN KEY (id) REFERENCES pr
 3. Third
 
 ### Controller Files (API or other)
-1. First
+1. .py
 2. Second
 3. Third
 
