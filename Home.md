@@ -26,7 +26,7 @@
 
 ***
 ### ERD
-![ERD Image](/Images/ERD)
+[[https://github.com/austin-hales/AugurSemesterProject/blob/master/Images/ERD.png|alt=ERD Image]]
 ### DDL
 
 `
