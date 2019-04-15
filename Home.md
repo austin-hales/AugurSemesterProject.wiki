@@ -27,8 +27,8 @@
 ***
 ### ERD
 ### DDL
-`
 
+`
 ALTER TABLE projects DROP FOREIGN KEY fk_projects;<br>
 ALTER TABLE projects DROP FOREIGN KEY fk_projects_1;<br>
 ALTER TABLE projects DROP FOREIGN KEY fk_projects_2;<br>
@@ -73,9 +73,7 @@ created_at timestamp NULL<br>
 
 ALTER TABLE projects ADD CONSTRAINT fk_projects FOREIGN KEY (id) REFERENCES project_languages (project_id) ON DELETE CASCADE ON UPDATE CASCADE;<br>
 ALTER TABLE projects ADD CONSTRAINT fk_projects_1 FOREIGN KEY (id) REFERENCES project_topics (project_id) ON DELETE CASCADE ON UPDATE CASCADE;<br>
-ALTER TABLE projects ADD CONSTRAINT fk_projects_2 FOREIGN KEY (id) REFERENCES project_goals (goals) ON DELETE CASCADE ON UPDATE CASCADE;<br>
-
-`
+ALTER TABLE projects ADD CONSTRAINT fk_projects_2 FOREIGN KEY (id) REFERENCES project_goals (goals) ON DELETE CASCADE ON UPDATE CASCADE;<br>`
 
 ***
 
