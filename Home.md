@@ -26,6 +26,7 @@
 
 ***
 ### ERD
+![ERD Image](/Images/ERD)
 ### DDL
 
 `
