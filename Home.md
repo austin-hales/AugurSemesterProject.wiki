@@ -33,8 +33,11 @@ ALTER TABLE projects DROP FOREIGN KEY fk_projects_1;
 ALTER TABLE projects DROP FOREIGN KEY fk_projects_2;
 
 DROP TABLE projects;
+
 DROP TABLE project_goals;
+
 DROP TABLE project_topics;
+
 DROP TABLE project_languages;
 
 CREATE TABLE projects (
